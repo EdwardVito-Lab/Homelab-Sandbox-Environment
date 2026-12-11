@@ -1,0 +1,12 @@
+osboxes@osboxes:~$ sudo grep -E 'sshd.*Accepted (password|publickey)' /var/log/auth.log
+osboxes@osboxes:~$ sudo grep -E 'sshd.*(Failed password|Invalid user)' /var/log/auth.log
+2026-12-11T18:45:56.118584+07:00 osboxes sshd[3224]: Invalid user labtest from 172.16.16.2 port 35544
+2026-12-11T18:45:59.693176+07:00 osboxes sshd[3224]: Failed password for invalid user labtest from 172.16.16.2 port 35544 ssh2
+2026-12-11T18:46:02.533097+07:00 osboxes sshd[3224]: Failed password for invalid user labtest from 172.16.16.2 port 35544 ssh2
+2026-12-11T18:46:05.998329+07:00 osboxes sshd[3224]: Failed password for invalid user labtest from 172.16.16.2 port 35544 ssh2
+2026-12-11T18:55:01.026201+07:00 osboxes sshd[4061]: Invalid user labtest from 172.16.16.2 port 44558
+2026-12-11T18:55:05.523887+07:00 osboxes sshd[4061]: Failed password for invalid user labtest from 172.16.16.2 port 44558 ssh2
+2026-12-11T18:55:10.622366+07:00 osboxes sshd[4061]: Failed password for invalid user labtest from 172.16.16.2 port 44558 ssh2
+2026-12-11T18:55:14.885501+07:00 osboxes sshd[4061]: Failed password for invalid user labtest from 172.16.16.2 port 44558 ssh2
+2026-12-11T19:10:52.194818+07:00 osboxes sudo:  osboxes : TTY=tty1 ; PWD=/home/osboxes ; USER=root ; COMMAND=/usr/bin/grep -E 'sshd.*(Failed password|Invalid us
+er)' /var/log/auth.log

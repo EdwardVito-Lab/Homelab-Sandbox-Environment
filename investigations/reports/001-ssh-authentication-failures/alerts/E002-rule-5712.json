@@ -1,0 +1,92 @@
+{
+  "_index": "wazuh-alerts-4.x-2026.12.11",
+  "_id": "sPH1ZKIBN7RI3pTWIVmK",
+  "_score": 1,
+  "_source": {
+    "agent": {
+      "ip": "10.10.10.3",
+      "name": "Ubuntu-S01",
+      "id": "003"
+    },
+    "data": {
+      "srcuser": "labtest",
+      "srcip": "172.16.16.2"
+    },
+    "rule": {
+      "mail": false,
+      "level": 10,
+      "hipaa": [
+        "164.312.b"
+      ],
+      "pci_dss": [
+        "11.4",
+        "10.2.4",
+        "10.2.5"
+      ],
+      "tsc": [
+        "CC6.1",
+        "CC6.8",
+        "CC7.2",
+        "CC7.3"
+      ],
+      "description": "sshd: brute force trying to get access to the system. Non existent user.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failures"
+      ],
+      "nist_800_53": [
+        "SI.4",
+        "AU.14",
+        "AC.7"
+      ],
+      "frequency": 8,
+      "gdpr": [
+        "IV_35.7.d",
+        "IV_32.2"
+      ],
+      "firedtimes": 1,
+      "mitre": {
+        "technique": [
+          "Brute Force"
+        ],
+        "id": [
+          "T1110"
+        ],
+        "tactic": [
+          "Credential Access"
+        ]
+      },
+      "id": "5712"
+    },
+    "full_log": "Dec 11 11:55:14 osboxes sshd[4061]: Failed password for invalid user labtest from 172.16.16.2 port 44558 ssh2",
+    "id": "1796990112.602606",
+    "timestamp": "2026-12-11T11:55:12.456+0000",
+    "predecoder": {
+      "hostname": "osboxes",
+      "program_name": "sshd",
+      "timestamp": "Dec 11 11:55:14"
+    },
+    "previous_output": "2026-12-11T18:55:14.885501+07:00 osboxes sshd[4061]: Failed password for invalid user labtest from 172.16.16.2 port 44558 ssh2\nDec 11 11:55:10 osboxes sshd[4061]: Failed password for invalid user labtest from 172.16.16.2 port 44558 ssh2\n2026-12-11T18:55:10.622366+07:00 osboxes sshd[4061]: Failed password for invalid user labtest from 172.16.16.2 port 44558 ssh2\nDec 11 11:55:05 osboxes sshd[4061]: Failed password for invalid user labtest from 172.16.16.2 port 44558 ssh2\nDec 11 11:55:01 osboxes sshd[4061]: Invalid user labtest from 172.16.16.2 port 44558\n2026-12-11T18:55:05.523887+07:00 osboxes sshd[4061]: Failed password for invalid user labtest from 172.16.16.2 port 44558 ssh2\n2026-12-11T18:55:01.026201+07:00 osboxes sshd[4061]: Invalid user labtest from 172.16.16.2 port 44558",
+    "manager": {
+      "name": "wazuh.manager"
+    },
+    "decoder": {
+      "parent": "sshd",
+      "name": "sshd"
+    },
+    "input": {
+      "type": "log"
+    },
+    "@timestamp": "2026-12-11T11:55:12.456Z",
+    "location": "journald"
+  },
+  "fields": {
+    "@timestamp": [
+      "2026-12-11T11:55:12.456Z"
+    ],
+    "timestamp": [
+      "2026-12-11T11:55:12.456Z"
+    ]
+  }
+}
