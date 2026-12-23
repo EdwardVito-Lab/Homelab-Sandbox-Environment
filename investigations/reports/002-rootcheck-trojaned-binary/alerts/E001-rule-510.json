@@ -1,0 +1,63 @@
+{
+  "_index": "wazuh-alerts-4.x-2026.12.23",
+  "_id": "aEcpoaIBC41GcYu84aqB",
+  "_version": 1,
+  "_score": null,
+  "_source": {
+    "input": {
+      "type": "log"
+    },
+    "agent": {
+      "ip": "192.168.100.198",
+      "name": "Ubuntu-C01",
+      "id": "001"
+    },
+    "manager": {
+      "name": "wazuh.manager"
+    },
+    "data": {
+      "file": "/usr/bin/diff",
+      "title": "Trojaned version of file detected."
+    },
+    "rule": {
+      "firedtimes": 4,
+      "mail": false,
+      "level": 7,
+      "pci_dss": [
+        "10.6.1"
+      ],
+      "description": "Host-based anomaly detection event (rootcheck).",
+      "groups": [
+        "ossec",
+        "rootcheck"
+      ],
+      "id": "510",
+      "gdpr": [
+        "IV_35.7.d"
+      ]
+    },
+    "location": "rootcheck",
+    "decoder": {
+      "name": "rootcheck"
+    },
+    "id": "1798000203.18040",
+    "full_log": "Trojaned version of file '/usr/bin/diff' detected. Signature used: 'bash|^/bin/sh|file\\.h|proc\\.h|/dev/[^n]|^/bin/.*sh' (Generic).",
+    "timestamp": "2026-12-23T04:30:03.595+0000"
+  },
+  "fields": {
+    "timestamp": [
+      "2026-12-23T04:30:03.595Z"
+    ]
+  },
+  "highlight": {
+    "manager.name": [
+      "@opensearch-dashboards-highlighted-field@wazuh.manager@/opensearch-dashboards-highlighted-field@"
+    ],
+    "agent.name": [
+      "@opensearch-dashboards-highlighted-field@Ubuntu-C01@/opensearch-dashboards-highlighted-field@"
+    ]
+  },
+  "sort": [
+    1798000203595
+  ]
+}
